@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .heading {
+            height: 100px;
+            width: 100%;
+            background-color: skyblue;
+            padding: 0 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .heading h1 {
+            text-decoration: bolder;
+            color: white;
+            font-size: 35px;
+        }
+
+        #heading1 {
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .nav-link a :hover {
+            text-decoration: underline;
+        }
+
+
+        .container {
+            width: 800px;
+            height: 600px;
+            margin: auto;
+            border: 2px solid;
+            padding: 30px;
+
+
+        }
+
+        .container2 {
+            display: flex;
+            gap: 50px;
+            align-items: flex-start;
+            padding: 20px;
+        }
+
+        .leftsection {
+            flex: 1;
+            margin-right: 30px;
+
+        }
+
+        .image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+
+
+
+        }
+
+        .image img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+
+        }
+
+        footer {
+            height: 100px;
+            width: 100%;
+            background-color: skyblue;
+            margin-bottom: 20px;
+            text-align: center;
+            padding: 50px;
+            text-decoration: bolder;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="heading">
+
+        <h1>Kumaun Food</h1>
+        <div>
+            <a href="#" id="heading1">Home</a>
+            <a href="#" id="heading1">About</a>
+            <a href="#" id="heading1">Contact</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="container2">
+            <div class="leftsection">
+                <h1>Jholi Bhaat</h1>
+                <h2>Ingredients</h2>
+                <ul>
+                    <li>rice</li>
+                    <li>Basen</li>
+                    <li>Spices</li>
+                    <li>Oil</li>
+                    <li>Water</li>
+                </ul>
+                <h2>Recipe</h2>
+                <ol>
+                    <li>Lorem ipsum dolor sit amet.</li>
+                    <li>Lorem ipsum dolor sit amet.</li>
+                    <li>Lorem ipsum dolor sit amet.</li>
+                </ol>
+            </div>
+            <div class="image">
+                <img src="jholibhat.webp">
+            </div>
+        </div>
+        <div class="container2">
+            <div class="leftsection">
+                <h1>Bhatt Jhola</h1>
+                <h2>Ingredients</h2>
+                <ul>
+                    <li>Bhatt</li>
+                    <li>Rice</li>
+                    <li>Spices</li>
+                    <li>Oil</li>
+                    <li>Water</li>
+                </ul>
+                <h2>Recipe</h2>
+                <ol>
+                    <li>Lorem ipsum dolor sit amet.</li>
+                    <li>Lorem ipsum dolor sit amet.</li>
+                    <li>Lorem ipsum dolor sit amet.</li>
+                </ol>
+            </div>
+            <div class="image">
+                <img src="jholibhat.webp">
+            </div>
+
+        </div>
+
+    </div>
+    <footer>
+        <div class="nav">&copy; 2025 kumauni food. All right reserved</div>
+    </footer>
+</body>
+
+</html>
